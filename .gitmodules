@@ -1,0 +1,15 @@
+[submodule "konzolos"]
+	path = konzolos
+	url = https://github.com/qtya69/konzolos.git
+[submodule "asztali"]
+	path = asztali
+	url = https://github.com/qtya69/asztali.git
+[submodule "web"]
+	path = web
+	url = https://github.com/qtya69/web.git
+[submodule "chefbackend"]
+	path = chefbackend
+	url = https://github.com/qtya69/chefbackend.git
+[submodule "cheffrontend"]
+	path = cheffrontend
+	url = https://github.com/qtya69/cheffrontend.git
